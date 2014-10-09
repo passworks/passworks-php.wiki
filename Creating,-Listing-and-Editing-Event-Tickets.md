@@ -10,11 +10,11 @@ $event_campaign_args = array(
 $event_campaign = $api->createEventTicketCampaign($event_campaign_args);
 print_r($event_campaign);
 
-// list all coupon campaigns
+// fetch all events campaigns as an array
 print_r($api->getEventTicketCampaigns()->toArray());
 
 
-// add a pass (coupon) to the coupon campaign
+// add a pass (event ticket) to the event ticket campaign campaign
 $event_card_args = array(
   'back_fields' => array(
     array(
