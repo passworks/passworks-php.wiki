@@ -1,3 +1,6 @@
+```php
+<?
+
   // create a store card / loyalty campaign
   $store_campaign_args = array(
     'name'              => "My Store card / Lotalty campaign",
@@ -42,3 +45,6 @@
   $extra              = array('push' => false);
   $updated_store_card = $api->updateStoreCard($store_campaign->id, $store_card->id, $store_update_params, $extra);
   print_r($updated_store_card);
+
+?>
+```
