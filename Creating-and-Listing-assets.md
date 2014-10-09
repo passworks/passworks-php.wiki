@@ -1,4 +1,4 @@
-´´´php
+```php
 <?
 
 // fetch a list of all assets
@@ -22,4 +22,4 @@ $asset = $api->getAsset('51838f55-8d40-4554-be22-03ae685a0a32');
 print_r($asset);
 
 ?>
-´´´
+```
