@@ -18,7 +18,7 @@ print_r($api->getCouponCampaigns()->toArray());
 // iterating all coupon campaigns
 $coupons = $api->getCouponCampaigns();
 foreach($coupons as $coupon){
-  print_f($coupon);
+  print_r($coupon);
 }
 
 // add a pass (coupon) to the coupon campaign
