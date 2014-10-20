@@ -54,5 +54,6 @@ $coupon_update_params  = array(
 $extra          = array('push' => false);
 $updated_coupon = $api->updateCoupon($coupon_campaign->id, $coupon->id, $coupon_update_params, $extra);
 
+print_r($updated_coupon);
 ?>
 ```
