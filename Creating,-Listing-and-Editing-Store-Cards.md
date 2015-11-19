@@ -1,6 +1,15 @@
 ```php
-<?
+<?php
 
+require 'vendor/autoload.php';
+
+use Passworks\Client;
+
+// Instantiate the Passworks client
+$api = new Passworks\Client('your api username', 'your api key');
+
+// upload a asset (background image)
+$api->createAsset('background', '/local-path-to-a-image/image.png');
   // create a store card / loyalty campaign
   $store_campaign_args = array(
     'name'              => "My Store card / Lotalty campaign",
