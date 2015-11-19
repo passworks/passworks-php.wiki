@@ -1,6 +1,3 @@
-Creating, Listing and Editing Coupons
-==========
-
 ```php
 <?php
 
