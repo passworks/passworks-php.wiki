@@ -55,5 +55,50 @@ $api->createAsset('background', '/local-path-to-a-image/image.png');
   $updated_store_card = $api->updateStoreCard($store_campaign->id, $store_card->id, $store_update_params, $extra);
   print_r($updated_store_card);
 
+
+// There are two reports available, a daily and a totalisation report
+// for more information, check the API documentation:
+// https://github.com/passworks/passworks-api/blob/master/v2/sections/reports.md
+//
+// Daily usage:
+// $report_params = array("start_date" => '2010-10-10', "end_date" => '2016-06-30');
+// $daily_report = $api->getStoreCardDailyReport($campaign_id, $report_params);
+
+// Totalisation
+$total_report = $api->getStoreCardTotalReport($coupon_campaign->id);
+$report_data = get_object_vars($total_report->report);
+
+print_r($report_data);
+// Array
+// (
+//     [apple] => stdClass Object
+//         (
+//             [installs_count] => 0
+//             [uninstalls_count] => 0
+//         )
+
+//     [android] => stdClass Object
+//         (
+//             [installs_count] => 2
+//             [uninstalls_count] => 0
+//         )
+
+//     [installs_count] => 2
+//     [uninstalls_count] => 0
+//     [redeems_count] => 0
+//     [fetches_count] => 0
+//     [downloads_count] => 1
+//     [views_count] => 0
+//     [creates_count] => 3
+//     [expires_count] => 0
+//     [pushes_count] => 0
+//     [updates_count] => 0
+//     [webhooks_count] => 0
+//     [api_calls_count] => 0
+//     [distribution_updates_count] => 0
+//     [active_count] => 2
+//     [removed_count] => 0
+// )
+
 ?>
 ```
